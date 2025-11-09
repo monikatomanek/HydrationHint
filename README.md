@@ -36,7 +36,7 @@ A simple WPF desktop app to remind you to stay hydrated, featuring:
 
 This repo uses a `.gitignore` to exclude:
 - `bin/`, `obj/`, `.vs/`, `.user` files
-- Temporary build artifacts
+- Temporary build artefacts
 - Machine-specific settings
 
 ---
@@ -50,4 +50,8 @@ This repo uses a `.gitignore` to exclude:
 
 ---
 
-## 🧃 Stay hydrated.
+## 📦 Download
+
+➡️ [Download HydrationHint v2.0.0](https://github.com/monikatomanek/HydrationHint/releases/latest)
+
+No setup required—just unzip and run `HydrationHint.exe`.
